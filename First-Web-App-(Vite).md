@@ -1,4 +1,3 @@
-# First Web App - Vite
 To create your first application, it is better to use `vite`. Fast build under prod, and support for `typescript` during development
 ### Creating project Vite
 We'll use the `vanilla-ts` template
